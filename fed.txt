@@ -1,0 +1,18 @@
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Personal Information</h1>
+    <h2> Personal details </h2>
+    <h3> Name : Sakthivel </h3>
+    <h3> Email: sakthivelsakthivel79553@gmail.com</h3>
+    <h3> Phone : +9080810059 </h3>
+    <h3> College : Takshashila University</h3>
+    <h3> Department : B.Sc CS AIML </h3>
+</body>
+</html>
